@@ -1,1 +1,10 @@
-extends: exa-inv
+queue_rules:
+  - name: HBMARK-PUBLICBASE-queue
+    queue_conditions: []
+pull_request_rules:
+  - name: HBMARK-PUBLICBASE rule
+    conditions:
+      - label=never-x
+    actions:
+      comment:
+        message: HBMARK-PUBLICBASE message
